@@ -1,0 +1,21 @@
+name: annuaire_utilisateurs
+description: "Mini-projet MVVM - Annuaire d'utilisateurs (Flutter & Dart, ISEP-AT)"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2       # gestion d'état pour relier View <-> ViewModel
+  http: ^1.2.2           # appels HTTP vers l'API REST
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
